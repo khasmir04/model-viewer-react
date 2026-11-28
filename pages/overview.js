@@ -1,4 +1,4 @@
-import {useState} from "react"
+import { useState } from "react"
 import Head from 'next/head'
 import PerfectScrollbar from 'react-perfect-scrollbar'
 
@@ -9,7 +9,7 @@ import LineChart from "../components/chart/LineChart"
 function overview() {
   const [sidebar, setSidebar] = useState(false)
 
-  function toggleSidebar(){
+  function toggleSidebar() {
     setSidebar(!sidebar)
   }
 
@@ -628,10 +628,8 @@ function overview() {
                         See All Rank
                       </a>
                     </div>
-                    
                   </div>
                 </div>
-
                 <div className="w-full lg:w-4/12 bg-gray-100 rounded-xl">
                   <div className=" p-8">
                     <div className="flex justify-between mb-10">
