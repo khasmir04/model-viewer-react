@@ -32,4 +32,5 @@ WEEK 2:
 ===============================================================
 gltf component also works on glb file
 - Lost transparency
-Upload to vercel: https://model-viewer-react-drab.vercel.app/
+Upload to vercel
+- https://model-viewer-react-drab.vercel.app/
